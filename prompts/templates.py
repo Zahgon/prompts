@@ -100,14 +100,7 @@ class Template:
         for a given model `model_name`.
 
         """
-
-        def wrapper(fn: Callable):
-            tpl = template(fn)
-            tpl.model = model_name
-            self.registry[model_name] = tpl
-            return tpl
-
-        return wrapper
+        pass
 
 
 def template(fn: Callable) -> Template:
